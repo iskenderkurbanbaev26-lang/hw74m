@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎬 Movie Finder</h1>
+            <p class="subtitle">Найдите информацию о любом фильме</p>
+        </header>
+        <section class="search-section">
+            <div class="search-box">
+                <input id="searchInput" type="text" placeholder="Введите название фильма..." autocomplete="off"
+                    aria-label="Поиск фильма">
+                <button id="searchBtn" aria-label="Найти фильм">
+                    Search</button>
+            </div>
+            <p id="searchStatus" class="status" role="status" aria-live="polite"></p>
+        </section>
+        <section class="results-section">
+            <div id="loading" class="loading">
+                <span class="spinner"></span>
+                <p>Поиск фильмов...</p>
+            </div>
+            <div id="moviesContainer" class="movies-grid" aria-label="Результаты поиска"></div>
+        </section>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
